@@ -1,0 +1,30 @@
+@import 'tailwindcss'; 
+
+@layer base {
+  :root {
+    /* Couleurs principales */
+    --color-primary: 99 102 241;   /* Indigo 500 */
+    --color-secondary: 107 114 128; /* Gray 500 */
+    
+    /* Backgrounds */
+    --bg-dark: 15 23 42;           /* Slate 900 */
+    --bg-card: 30 41 59;           /* Slate 800 */
+    
+    /* Textes */
+    --text-main: 248 250 252;      /* Slate 50 */
+  }
+
+  body {
+    @apply antialiased;
+    background-color: rgb(var(--bg-dark));
+    color: rgb(var(--text-main));
+    font-family: 'Inter', system-ui, sans-serif;
+  }
+}
+
+@layer components {
+  /* On peut créer des classes réutilisables ici si besoin */
+  .btn-quiz {
+    @apply relative overflow-hidden px-6 py-3 rounded-lg font-semibold transition-all active:scale-95;
+  }
+}
